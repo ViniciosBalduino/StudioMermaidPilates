@@ -1,0 +1,17 @@
+[
+  {
+    "nome": "Pilates Solo",
+    "descricao": "O Pilates Solo trabalha força, flexibilidade, equilíbrio e consciência corporal utilizando apenas o peso do próprio corpo. Ideal para quem busca condicionamento físico, prevenção de lesões e melhora da postura.",
+    "imagem": "./pilates-solo.jpg"
+  },
+  {
+    "nome": "Pilates com Aparelhos",
+    "descricao": "Modalidade realizada com equipamentos específicos como Reformer, Cadillac e Chair. Indicada para reabilitação, fortalecimento muscular profundo e evolução técnica dos exercícios.",
+    "imagem": "./pilates-aparelhos.jpg"
+  },
+  {
+    "nome": "Pilates para Idosos",
+    "descricao": "Voltado para a terceira idade, foca no fortalecimento, mobilidade, equilíbrio e autonomia para as atividades do dia a dia, sempre com segurança e acompanhamento profissional.",
+    "imagem": "./pilates-idosos.jpg"
+  }
+]
